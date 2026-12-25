@@ -4,6 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>kyyddb｜个人游戏经历与作品集</title>
+  <meta name="description" content="kyyddb 个人游戏经历与作品集：101 款跨品类游戏体验档案、7 年玩家群运营、AI 辅助 HTML5 肉鸽原型与 Game Jam 协作项目展示。" />
+  <meta property="og:title" content="kyyddb｜个人游戏经历与作品集" />
+  <meta property="og:description" content="101 款跨品类游戏体验档案、核心游戏拆解、HTML5 肉鸽与 Game Jam 项目展示。" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111827'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23FFFFFF' font-family='monospace' font-weight='700' font-size='28'%3EKY%3C/text%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet">
@@ -665,8 +670,89 @@
 
     .quad-gacha-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(2, 1fr);
       gap: 16px;
+    }
+
+    .ark-wide-layout {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 20px;
+      align-items: center;
+    }
+
+    .trigger-chips-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+
+    .trigger-chip {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 9px;
+      border-radius: 7px;
+      background: var(--bg-canvas);
+      border: 1px solid var(--border);
+      color: var(--ink-primary);
+    }
+
+    .pcr-contrast-box {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      flex: 1;
+      justify-content: center;
+    }
+
+    .pcr-contrast-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+    }
+
+    .pcr-mini-stat {
+      background: var(--bg-canvas);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 9px 11px;
+    }
+
+    .pcr-mini-stat strong {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 13.5px;
+      color: var(--ink-primary);
+      margin-bottom: 2px;
+    }
+
+    .pcr-mini-stat span {
+      font-size: 12px;
+      color: var(--ink-muted);
+      line-height: 1.4;
+    }
+
+    .webgame-group {
+      margin-top: 12px;
+    }
+
+    .webgame-group-title {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--ink-secondary);
+      margin-bottom: 7px;
+    }
+
+    .proj-actions-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
     }
 
     /* ==================== SECTION 2: PROJECTS & DEMOS ==================== */
@@ -1069,7 +1155,7 @@
 
     .hex-reader p:last-child { margin-bottom: 0; }
 
-    /* ==================== SECTION 4: 74 GAMES ARCHIVE ==================== */
+    /* ==================== SECTION 4: 101 GAMES ARCHIVE ==================== */
     .archive-controls {
       display: flex;
       align-items: center;
@@ -1397,6 +1483,7 @@
       .deep-games-grid,
       .compare-grid,
       .quad-gacha-grid,
+      .ark-wide-layout,
       .project-pane.active,
       .hex-cards,
       .archive-grid {
@@ -1410,7 +1497,7 @@
     @media (max-width: 600px) {
       .hero { padding: 36px 0 44px; }
       .section { padding: 48px 0; }
-      .hero-metrics, .hero-gallery, .proj-visual-row { grid-template-columns: 1fr; }
+      .hero-metrics, .hero-gallery, .proj-visual-row, .pcr-contrast-grid { grid-template-columns: 1fr; }
       .lead-game-card, .project-stage, .hex-board { padding: 20px; }
     }
   </style>
@@ -1444,7 +1531,7 @@
         </div>
         <h1 class="hero-title">kyyddb</h1>
         <p class="hero-sub">
-          从小学 4399 页游一路玩到现在，累计体验 74 款跨品类游戏，MOBA 和射击玩得最久。除了当玩家，也带过七年 45 人玩家群、做过 130 小时斗魂竞技场实战指导、从零做过双平台游戏账号，进过 21 天 Game Jam 团队，自己也动手搭过两个小游戏原型。
+          从小学 4399 页游一路玩到现在，累计体验 101 款跨品类游戏，MOBA、射击与二次元长线玩得最久。除了当玩家，也做了七年 45 人玩家群核心管理员、130 小时斗魂竞技场实战指导、多平台游戏内容账号，参加过 21 天 Game Jam 团队协作，2026 年也用 AI 辅助主导落地了两款可玩的 HTML5 肉鸽小游戏与两个早期原型。
         </p>
         <div class="hero-actions">
           <a class="btn-primary" href="#projects">看项目与 Demo</a>
@@ -1453,16 +1540,16 @@
         </div>
         <div class="hero-metrics">
           <div class="metric-box">
-            <div class="metric-val">74 款</div>
-            <div class="metric-label">45 款正式版 + 29 款童年页游，十年跨品类体验</div>
+            <div class="metric-val">101 款</div>
+            <div class="metric-label">57 款正式/测试版 + 44 款童年页游，十年跨品类体验（去重独立 IP 99 款）</div>
           </div>
           <div class="metric-box">
             <div class="metric-val">7 年</div>
-            <div class="metric-label">45 人玩家群主，千次开黑与数十场群内小赛事</div>
+            <div class="metric-label">45 人玩家群核心管理员，千次开黑与数十场群内小赛事</div>
           </div>
           <div class="metric-box">
-            <div class="metric-val">3 个</div>
-            <div class="metric-label">Game Jam 完赛作品 + 2 个 AI 辅助玩法原型</div>
+            <div class="metric-val">5 个</div>
+            <div class="metric-label">2 款 AI 辅助 HTML5 完赛游戏 + 1 款团队 Game Jam 作品 + 2 个本地玩法原型</div>
           </div>
         </div>
       </div>
@@ -1577,7 +1664,7 @@
             </div>
           </div>
           <p class="game-card-body">
-            早期打排位和英雄联盟一样，主要想看看自己的水平在哪里，最高打到荣耀王者 100 星和巅峰赛 1600+。王者的匹配和排位环境分化很明显，打排位体验更好，所以我平时基本把排位当匹配打，没那么在意输赢，更多是跟着固定朋友社交开黑。今年限时「共鸣之战」上线后，我很快摸清了主流强势构筑，多英雄被动叠加的爽感非常上头，不过模式下架后落差太大，之后就没再打开过。
+            早期打排位和英雄联盟一样，主要想看看自己的水平在哪里，最高打到荣耀王者 100 星和巅峰赛 1600+。王者的匹配和排位环境分化很明显，打排位体验更好，所以我平时基本把排位当匹配打，没那么在意输赢，更多是跟着固定朋友社交开黑。2026 年限时「共鸣之战」上线后，我很快摸清了主流强势构筑，多英雄被动叠加的爽感非常上头，不过模式下架后落差太大，之后就没再打开过。
           </p>
         </article>
 
@@ -1589,11 +1676,37 @@
                 <h3>《守望先锋》</h3>
                 <span class="tag">英雄射击 FPS</span>
               </div>
-              <div class="game-meta-line">124 小时 · 预设职责白金三 · 今年万圣节深度体验「疯狂谜影」</div>
+              <div class="game-meta-line">124 小时 · 预设职责白金三 · 2026 年万圣节深度体验「疯狂谜影」</div>
             </div>
           </div>
           <p class="game-card-body">
-            趁着守望先锋十周年圆梦，专门入坑体验了这款 2016 年的年度最佳游戏，打了 124 小时到预设职责白金三。今年万圣节期间深度沉迷了限时「疯狂谜影」模式，局内随机强化打起来非常上头。后来万圣节模式下架，加上自己最喜欢玩的英雄「路霸」重做后手感变了，就慢慢淡游了。
+            2026 年趁着守望先锋十周年圆梦入坑体验了这款 2016 年的年度最佳游戏，打了 124 小时到预设职责白金三。2026 年万圣节期间深度沉迷了限时「疯狂谜影」模式，局内随机强化打起来非常上头。后来万圣节模式下架，加上自己最喜欢玩的英雄「路霸」重做后手感变了，就慢慢淡游了。
+          </p>
+        </article>
+
+        <!-- Fate Trigger (New) -->
+        <article class="game-card">
+          <div class="game-card-head">
+            <div>
+              <div class="game-title-row">
+                <h3>《命运扳机》</h3>
+                <span class="tag tag-blue">二次元搜打撤</span>
+                <span class="tag tag-amber">2026.12 付费内测</span>
+              </div>
+            </div>
+          </div>
+          <div class="trigger-chips-row">
+            <span class="trigger-chip">37.2H+</span>
+            <span class="trigger-chip">161 场+</span>
+            <span class="trigger-chip">大师 I</span>
+            <span class="trigger-chip">全服矩阵段位第 183 名</span>
+            <span class="trigger-chip">撤离率 54.6%</span>
+            <span class="trigger-chip">总资产 80.5M+</span>
+            <span class="trigger-chip">出红 58 次</span>
+            <span class="trigger-chip">制造枢纽全满级</span>
+          </div>
+          <p class="game-card-body">
+            2026 年 12 月双生测试期间深度游玩矩阵行动模式，结算拿到全服矩阵段位第 183 名。完整跑通了局内搜索撤离与局外制造枢纽全满级养成（测算单赛季毕业时长约 45 小时），熟记前两张地图（「初始奇点」「破碎中枢」）Boss、小怪刷点以及单局 5 到 6 队的刷新节奏，摸清了单/双/三排卡战备跑刀路线和枪械改装思路。整体搜打撤和局外养成底子很扎实，测试期最大的短板是玩家基数偏少，影响了匹配和对局生态。
           </p>
         </article>
 
@@ -1610,39 +1723,43 @@
             </div>
           </div>
           <div class="nz-pair">
-            <div class="proof-frame dark-mat" onclick="openLightbox('nzHours', '《逆战：未来》平台实测时长 469.1 小时', '今年深度投入的射击产品，累计 469.1 小时。', false)">
-              <img data-asset="nzHours" src="images/nz-hours.jpg" alt="逆战未来 469.1 小时实拍" />
+            <div class="proof-frame dark-mat" onclick="openLightbox('nzHours', '《逆战：未来》平台实测时长 469.1 小时', '2026 年深度投入的射击产品，累计 469.1 小时。', false)">
+              <img data-asset="nzHours" src="images/nz-hours.jpg" loading="lazy" alt="逆战未来 469.1 小时实拍" />
               <span class="proof-badge">放大</span>
             </div>
             <div class="proof-frame" onclick="openLightbox('nzFull', '《逆战：未来》S0/S1 仓库全收集实拍长图', 'S0/S1 全金武紫武、插件与饰品全收集截图。付费点集中在角色与武器皮肤，不影响实际强度。', true)">
-              <img data-asset="nzThumb" src="images/nz-collect-thumb.jpg" alt="逆战未来 S0/S1 全收集预览" />
+              <img data-asset="nzThumb" src="images/nz-collect-thumb.jpg" loading="lazy" alt="逆战未来 S0/S1 全收集预览" />
               <span class="proof-badge">查看完整长图</span>
             </div>
           </div>
           <p class="game-card-body">
-            今年花时间最多的射击游戏。拉着我肝了 469 小时的不是战力比拼，是仓库进度条和“处于第一梯队、能给别人出攻略”的身份感。它的氪金点全在角色和武器皮肤，不卖强度。但边界也很清晰：S0/S1 东西全部集满之后，目标感消失，S2 我就直接退坑了。
+            2026 年花时间最多的射击游戏。拉着我肝了 469 小时的不是战力比拼，是仓库进度条和“处于第一梯队、能给别人出攻略”的身份感。它的氪金点全在角色和武器皮肤，不卖强度。但边界也很清晰：S0/S1 东西全部集满之后，目标感消失，S2 我就直接退坑了。
           </p>
         </article>
 
         <!-- Arknights (Uncropped wide panel!) -->
-        <article class="game-card">
-          <div class="game-card-head">
-            <div>
-              <div class="game-title-row">
-                <h3>《明日方舟》</h3>
-                <span class="tag">塔防 TD · 二次元</span>
-                <span class="tag tag-amber">签到 2099 天</span>
+        <article class="game-card game-card-wide">
+          <div class="ark-wide-layout">
+            <div style="display:flex; flex-direction:column; gap:12px;">
+              <div class="game-card-head">
+                <div>
+                  <div class="game-title-row">
+                    <h3>《明日方舟》</h3>
+                    <span class="tag">塔防 TD · 二次元</span>
+                    <span class="tag tag-amber">签到 2099 天</span>
+                  </div>
+                  <div class="game-meta-line">注册 2642 天 · 120 级 · 集成战略 5 期累计解锁 1045 件藏品 · 微氪约 600 元</div>
+                </div>
               </div>
-              <div class="game-meta-line">注册 2642 天 · 120 级 · 集成战略 5 期累计解锁 1045 件藏品 · 微氪约 600 元</div>
+              <p class="game-card-body">
+                我玩过日常负担最轻的长线游戏。每天十几分钟就能清完日常，隔两天不上线也不会落后，社交压力极低，更像一部单机养成。皮肤、UI 和潜能付费不卡普通玩家的收集体验，零氪和低氪也能拿全图鉴，玩家才有精力留下来看剧情和做二创。
+              </p>
+            </div>
+            <div class="proof-frame proof-ratio-ban dark-mat" onclick="openLightbox('ark', '《明日方舟》累计签到 2099 天与数据面板实拍', '注册 2642 天、累计签到 2099 天，等级 120/80，满杀剿灭 35，主线 15-10；集成战略（肉鸽）5 期累计解锁 1045 件藏品（傀影 211 + 水月 205 + 探索者 202 + 萨卡兹 234 + 界园 193）。', false)">
+              <img data-asset="ark" src="images/arknights-stats.jpg" loading="lazy" alt="明日方舟成就收集实拍" />
+              <span class="proof-badge">放大</span>
             </div>
           </div>
-          <div class="proof-frame proof-ratio-ban dark-mat" onclick="openLightbox('ark', '《明日方舟》累计签到 2099 天与数据面板实拍', '注册 2642 天、累计签到 2099 天，等级 120/80，满杀剿灭 35，主线 15-10；集成战略（肉鸽）5 期累计解锁 1045 件藏品（傀影 211 + 水月 205 + 探索者 202 + 萨卡兹 234 + 界园 193）。', false)">
-            <img data-asset="ark" src="images/arknights-stats.jpg" alt="明日方舟成就收集实拍" />
-            <span class="proof-badge">放大</span>
-          </div>
-          <p class="game-card-body">
-            我玩过日常负担最轻的长线游戏。每天十几分钟就能清完日常，隔两天不上线也不会落后，社交压力极低，更像一部单机养成。皮肤、UI 和潜能付费不卡普通玩家的收集体验，零氪和低氪也能拿全图鉴，玩家才有精力留下来看剧情和做二创。
-          </p>
         </article>
 
         <!-- Phantom Blade Zero vs Black Myth: Wukong -->
@@ -1664,7 +1781,7 @@
                 <span class="mono" style="font-size:12.5px; color:var(--accent-cobalt);">33.43H 一周目 / Steam 42.2H 全成就</span>
               </div>
               <div class="proof-frame proof-ratio-wide" onclick="openLightbox('pbzFull', '《影之刃零》一周目全清实拍长图', '33.43 小时完成一周目：BOSS 战绩 75/75、全收集 511/511、地图探索 509/509、身陨 94 次，九张地图全部 100% 清空；Steam 累计 42.2H 达成 66/66 全成就。', true)">
-                <img data-asset="pbzThumb" src="images/pbz-thumb.jpg" alt="影之刃零全收集顶部预览" />
+                <img data-asset="pbzThumb" src="images/pbz-thumb.jpg" loading="lazy" alt="影之刃零全收集顶部预览" />
                 <span class="proof-badge">滚屏查看完整长图</span>
               </div>
               <p class="game-card-body" style="font-size:13.5px;">
@@ -1678,7 +1795,7 @@
                 <span class="mono" style="font-size:12.5px; color:var(--ink-muted);">29.2H · 全收集 175/245</span>
               </div>
               <div class="proof-frame proof-ratio-wide" onclick="openLightbox('bmwFull', '《黑神话：悟空》实拍统计长图', '累计游玩 29.2 小时推进至第五回，全收集 175/245，影神图 156/203。中间被打断后再未打开，结局靠直播与视频补完。', true)">
-                <img data-asset="bmwThumb" src="images/bmw-thumb.jpg" alt="黑神话悟空进度顶部预览" />
+                <img data-asset="bmwThumb" src="images/bmw-thumb.jpg" loading="lazy" alt="黑神话悟空进度顶部预览" />
                 <span class="proof-badge">滚屏查看完整长图</span>
               </div>
               <p class="game-card-body" style="font-size:13.5px;">
@@ -1688,13 +1805,13 @@
           </div>
         </article>
 
-        <!-- HSR + Roco + Endfield (Uncropped 4:3 frames + hover-only badges!) -->
+        <!-- HSR + Roco + Endfield + PCR (Symmetrical 2x2 Grid) -->
         <article class="game-card game-card-wide">
           <div class="game-card-head">
             <div>
               <div class="game-title-row">
                 <h3>长线二游与大世界养成</h3>
-                <span class="tag">RPG / 捉宠养成 / ARPG</span>
+                <span class="tag">RPG / 捉宠养成 / ARPG / 强弱社交对照</span>
               </div>
             </div>
           </div>
@@ -1702,14 +1819,14 @@
             <div class="compare-panel">
               <div class="compare-panel-title">
                 <span>《崩坏：星穹铁道》</span>
-                <span class="mono" style="font-size:12px; color:var(--accent-cobalt);">约 997 天</span>
+                <span class="mono" style="font-size:12px; color:var(--accent-cobalt);">开服入坑 · 注册约 997 天</span>
               </div>
-              <div class="proof-frame proof-ratio-card indigo-mat" onclick="openLightbox('hsr', '《崩坏：星穹铁道》账号记录', '微氪约 500 元，长期体验模拟宇宙、差分宇宙和货币战争等常驻副玩法，也是「困意」小红书求助帖的直接素材来源。', false)">
-                <img data-asset="hsr" src="images/hsr-stats.jpg" alt="崩坏星穹铁道成绩实拍" />
+              <div class="proof-frame proof-ratio-card indigo-mat" onclick="openLightbox('hsr', '《崩坏：星穹铁道》账号记录', '2023 年 4 月开服入坑，注册约 997 天，微氪约 500 元。经历 3.7 版本阶段性退坑与 2026 年 12 月回流，长期体验模拟宇宙、差分宇宙和货币战争等常驻副玩法。', false)">
+                <img data-asset="hsr" src="images/hsr-stats.jpg" loading="lazy" alt="崩坏星穹铁道成绩实拍" />
                 <span class="proof-badge">放大</span>
               </div>
               <p class="game-card-body" style="font-size:13.2px;">
-                从模拟宇宙一路玩到差分宇宙和货币战争，直观看到常驻肉鸽副玩法怎么在长草期把老角色重新盘活，拉长了版本的可玩时间。
+                2023 年 4 月开服入坑，2025 年底在 3.7 版本阶段性退坑约一年（未推 4.0 主线），2026 年 12 月回流。从模拟宇宙一路玩到差分宇宙和货币战争，直观看到常驻肉鸽副玩法怎么在长草期把老角色重新盘活、拉长版本可玩时间；也在货币战争里体会过 PVE 玩家反复重开刷初始爽局的心理。
               </p>
             </div>
 
@@ -1719,7 +1836,7 @@
                 <span class="mono" style="font-size:12px; color:var(--accent-cobalt);">511.8H · 四赛季大师</span>
               </div>
               <div class="proof-frame proof-ratio-card light-mat" onclick="openLightbox('roco', '《洛克王国：世界》511.8H 四赛季大师与异色全收集', '四赛季竞技场大师、异色全收集，外观与通行证累计约 250 元。付费仅服装与入场特效，通行证精灵还可通过好友社交进入他人世界捕捉。', false)">
-                <img data-asset="roco" src="images/roco-stats.jpg" alt="洛克王国世界成就收集实拍" />
+                <img data-asset="roco" src="images/roco-stats.jpg" loading="lazy" alt="洛克王国世界成就收集实拍" />
                 <span class="proof-badge">放大</span>
               </div>
               <p class="game-card-body" style="font-size:13.2px;">
@@ -1733,11 +1850,41 @@
                 <span class="mono" style="font-size:12px; color:var(--accent-cobalt);">权限等级 60</span>
               </div>
               <div class="proof-frame proof-ratio-card dark-mat" onclick="openLightbox('endfield', '《明日方舟：终末地》权限 60 级实拍面板', '2026 年 2 月 13 日开服苏醒，权限等级 60、探索等级 7、干员 28、武器 53、档案 134、光荣之路 67。', false)">
-                <img data-asset="endfield" src="images/endfield-stats.jpg" alt="终末地成就收集实拍" />
+                <img data-asset="endfield" src="images/endfield-stats.jpg" loading="lazy" alt="终末地成就收集实拍" />
                 <span class="proof-badge">放大</span>
               </div>
               <p class="game-card-body" style="font-size:13.2px;">
                 2026 年 2 月开服第一批入坑，打到权限 60 级、探索 7 级，完整体验了跨端二游开荒期的探索与基建循环节奏。
+              </p>
+            </div>
+
+            <div class="compare-panel">
+              <div class="compare-panel-title">
+                <span>《公主连结 Re:Dive（B 服）》</span>
+                <span class="mono" style="font-size:12px; color:var(--ink-muted);">2020.04 – 2021.01</span>
+              </div>
+              <div class="pcr-contrast-box">
+                <div class="pcr-contrast-grid">
+                  <div class="pcr-mini-stat">
+                    <strong>竞技场登顶第 1</strong>
+                    <span>靠阵容克制与作业拆解上分</span>
+                  </div>
+                  <div class="pcr-mini-stat">
+                    <strong>公会战九千名段位</strong>
+                    <span>亲历“挂树 / 代刀 / 排表”高压期</span>
+                  </div>
+                  <div class="pcr-mini-stat">
+                    <strong>退坑节点</strong>
+                    <span>公会解散后随之退坑停玩</span>
+                  </div>
+                  <div class="pcr-mini-stat">
+                    <strong>对照样本</strong>
+                    <span>与《明日方舟》弱社交长留形成正反对照</span>
+                  </div>
+                </div>
+              </div>
+              <p class="game-card-body" style="font-size:13.2px;">
+                2020 年 4 月至 2021 年 1 月深度游玩 B 服，竞技场靠阵容克制登顶第一；公会战阶段亲历“挂树 / 代刀”高压强社交直至公会解散退坑，和《明日方舟》低负担单机式养成形成鲜明对照。
               </p>
             </div>
           </div>
@@ -1757,65 +1904,83 @@
       </div>
 
       <div class="project-tabs" role="tablist">
-        <button class="proj-tab active" type="button" data-proj="jam">01｜Game Jam《粘液怪》</button>
-        <button class="proj-tab" type="button" data-proj="demos">02｜个人原型：《寻基缘》& 割草 Demo</button>
-        <button class="proj-tab" type="button" data-proj="kunyi">03｜「困意」双平台账号</button>
-        <button class="proj-tab" type="button" data-proj="community">04｜7 年玩家群 · 斗魂指导 · 短视频</button>
+        <button class="proj-tab active" type="button" data-proj="baoshu">01｜HTML5 肉鸽《这菜保熟吗？》</button>
+        <button class="proj-tab" type="button" data-proj="lunhui">02｜大赛作品《轮回刷宝录》</button>
+        <button class="proj-tab" type="button" data-proj="kunyi">03｜「困意」多平台内容账号</button>
+        <button class="proj-tab" type="button" data-proj="jam-demos">04｜《粘液怪》& 本地原型</button>
+        <button class="proj-tab" type="button" data-proj="community">05｜7 年玩家群 · 斗魂 · 短视频</button>
       </div>
 
       <div class="project-stage">
-        <!-- Pane 1: Game Jam -->
-        <div class="project-pane active" id="pane-jam">
+        <!-- Pane 1: Baoshu -->
+        <div class="project-pane active" id="pane-baoshu">
           <div class="proj-info">
-            <span class="tag tag-blue">研发协作 · 21 天完赛</span>
-            <h3>TapTap 聚光灯 Game Jam《粘液怪》</h3>
-            <div class="proj-sub">2026.10 ｜ 7 人跨职能团队（策划 / 程序 / 美术） ｜ 副策划（叙事与文案方向）</div>
+            <span class="tag tag-blue">HTML5 肉鸽原型 · 已封版</span>
+            <h3>HTML5 肉鸽原型《这菜保熟吗？》</h3>
+            <div class="proj-sub">2026.11 – 2026.12 ｜ 2 人小队主创（玩法数值框架 / AI 协作落地）｜ 已完成封版与 95 秒实机演示（评审中）</div>
             <ul class="proj-list">
-              <li>立项期提出「以怪物为视角反击人类」的核心设定，被团队采纳为「实验体七号逃出实验室」的世界观基底。</li>
-              <li>玩法框架最终采用主策方案，我负责在已有 4 关漫画过场的基础上，设计「每关结束后以文档承接」的碎片化叙事结构，并补全全部剧情文案。</li>
-              <li>完整经历内部试玩发现方向偏差后整组推倒重来的迭代过程，体验 4 关剧情原型并反馈了触手崩断和落点控制的操作手感问题。</li>
+              <li>结合「菜场杆秤 + 都市修仙渡劫 + 肉鸽增量」设计 5 分钟单屏不断流转盘循环，包含 8 格旋转秤盘急刹称重、压中铜钉双格连携、1.5 秒拍秤改命、连击引爆 10 秒灵潮，以及无损继星、25 抽保底、帮工合体、法宝镀金与渡劫机制。</li>
+              <li>早期版本因为切屏卖菜严重打断节奏，和负责盲测的同伴反复试玩后直接推倒重做为单屏不断流架构，精简多余弹窗并打磨压线手感判定。</li>
+              <li>本人主导玩法需求拆解、数值调优与验收测试，借助 AI（Google Antigravity 等）辅助实现原生 HTML5 + Canvas 2D 代码、Web Audio 实时合成音效与手绘风格美术，并独立剪辑 95 秒实机演示片。</li>
             </ul>
-            <a class="btn-primary" href="https://www.taptap.cn/app/987134" target="_blank" rel="noopener noreferrer">
-              前往 TapTap 作品页在线试玩
-            </a>
+            <div class="proj-actions-row">
+              <a class="btn-primary" href="https://baoshu-game.app.workbuddy.host/?sharecode=GZA7GQITEU" target="_blank" rel="noopener noreferrer">
+                打开在线试玩链接
+              </a>
+            </div>
           </div>
           <div class="proj-visuals">
-            <div class="proof-frame proof-ratio-wide" onclick="openLightbox('slime', '《粘液怪》游戏内实机画面', 'TapTap 聚光灯 2026 Game Jam（主题：涌现）7 人团队完赛作品实机画面。', false)">
-              <img data-asset="slime" src="images/slime-gameplay.jpg" alt="粘液怪游戏实机画面" />
-              <span class="proof-badge">放大</span>
-            </div>
-            <div class="proof-frame proof-ratio-ban dark-mat" onclick="openLightbox('jamPage', 'TapTap 聚光灯《粘液怪》官方作品页', '已上架 TapTap 试玩评审页面（taptap.cn/app/987134）。', false)">
-              <img data-asset="jamPage" src="images/gamejam-page.jpg" alt="TapTap Game Jam 作品页截图" />
-              <span class="proof-badge">放大</span>
+            <div class="stat-board-4">
+              <div class="stat-card-clean">
+                <div class="big">5 分钟循环</div>
+                <div class="desc">推倒切屏卖菜旧版，重做为单屏不断流转盘架构，节奏紧凑无冗余弹窗</div>
+              </div>
+              <div class="stat-card-clean">
+                <div class="big">8 格秤盘</div>
+                <div class="desc">急刹称重 + 压中铜钉双格连携 + 1.5s 拍秤改命 + 连击引爆 10s 灵潮</div>
+              </div>
+              <div class="stat-card-clean">
+                <div class="big">AI 协作落地</div>
+                <div class="desc">主导需求拆解、数值调优与验收，AI 辅助实现 Canvas 2D、Web Audio 与手绘美术</div>
+              </div>
+              <div class="stat-card-clean">
+                <div class="big">95 秒演示</div>
+                <div class="desc">已完成封版与 95 秒实机演示片剪辑，当前处于评审阶段（可点击左侧链接在线试玩）</div>
+              </div>
             </div>
           </div>
         </div>
 
-        <!-- Pane 2: Personal Demos -->
-        <div class="project-pane" id="pane-demos">
+        <!-- Pane 2: Lunhui -->
+        <div class="project-pane" id="pane-lunhui">
           <div class="proj-info">
-            <span class="tag tag-amber">AI 辅助原型落地 · 2 款可玩 Demo</span>
-            <h3>《寻基缘》Godot 原型 & 像素生存割草 Demo</h3>
-            <div class="proj-sub">2026 ｜ 个人主导玩法循环设计与调试验收 ｜ 脚本代码由 AI 辅助实现</div>
+            <span class="tag tag-amber">AI 游戏创作大赛 · 已完赛投稿</span>
+            <h3>AI 游戏创作大赛《轮回刷宝录》</h3>
+            <div class="proj-sub">2026.12 ｜ 2026 游点灵全国 AI 游戏创作大赛 · 独立主创与跨平台宣发 ｜ 已完赛投稿</div>
             <ul class="proj-list">
-              <li><strong>《寻基缘》（Godot，原型开发中）：</strong>融合「修仙题材 + 搜打撤 + 卡牌 + 合成爬塔肉鸽」机制的个人实验 Demo，目前已跑通「搜刮 → 合成 → 战斗 → 撤离」最小可玩循环。</li>
-              <li><strong>俯视角像素生存割草 Demo（Python + Pygame）：</strong>独立完成武器、宝箱、附魔与 4 个关卡的需求拆解和验收调试，打包为可双击运行的 EXE 文件，能完整通关。</li>
+              <li>独立设计 9:16 竖屏单手可玩的复古像素挂机转盘刷宝肉鸽，包含自动横版刷怪、8 格复古转盘爆装（弱装自动分解）、海克斯三选一（砍刀暴击 / 召唤兄弟 / 炼金炸弹）及 99 重套娃循环、隐藏 Boss 与真结局。</li>
+              <li>在平台网页端生成报错后，切换为本地 HTML5 单文件构建并通过 WorkBuddy 部署（代码部分由 AI 辅助实现）；实测排查并修掉了早期版本护甲减伤写死、分解经验过高导致高频弹窗打断、自动转盘钱币溢出等典型增量数值与交互坑。</li>
+              <li>配合「困意的 AI 呆猫」人设制作并发布 B 站 3 分 13 秒实机整活视频，联动小红书与小黑盒做差异化图文宣发与评论互动。</li>
             </ul>
           </div>
           <div class="proj-visuals">
-            <div class="proj-visual-row">
-              <div class="proof-frame proof-ratio-wide" onclick="openLightbox('xjy1', '《寻基缘》Godot 实机画面（1）', '修仙题材搜打撤 + 卡牌 + 合成爬塔肉鸽原型，已跑通搜刮→合成→战斗→撤离核心循环。', false)">
-                <img data-asset="xjy1" src="images/xunjiyuan-1.jpg" alt="寻基缘实机图1" />
-                <span class="proof-badge">放大</span>
+            <div class="stat-board-4">
+              <div class="stat-card-clean">
+                <div class="big">9:16 竖屏</div>
+                <div class="desc">单手可玩的复古像素挂机转盘刷宝肉鸽，自动横版刷怪配合 8 格转盘爆装</div>
               </div>
-              <div class="proof-frame proof-ratio-wide" onclick="openLightbox('xjy2', '《寻基缘》Godot 实机画面（2）', '局内卡牌与合成战斗界面的原型验证画面。', false)">
-                <img data-asset="xjy2" src="images/xunjiyuan-2.jpg" alt="寻基缘实机图2" />
-                <span class="proof-badge">放大</span>
+              <div class="stat-card-clean">
+                <div class="big">三选一构筑</div>
+                <div class="desc">砍刀暴击 / 召唤兄弟 / 炼金炸弹流派，叠加 99 重套娃循环、隐藏 Boss 与真结局</div>
               </div>
-            </div>
-            <div class="proof-frame proof-ratio-wide light-mat" onclick="openLightbox('grass', 'Python + Pygame 俯视角像素生存割草 Demo', '包含武器、宝箱、附魔与 4 个完整关卡，本地可双击 EXE 通关运行。', false)">
-              <img data-asset="grass" src="images/grass-demo.jpg" alt="像素生存割草 Demo 实拍" />
-              <span class="proof-badge">放大</span>
+              <div class="stat-card-clean">
+                <div class="big">数值与交互排坑</div>
+                <div class="desc">本地 HTML5 单文件构建，修复护甲写死、分解弹窗打断节奏、钱币溢出等增量坑</div>
+              </div>
+              <div class="stat-card-clean">
+                <div class="big">3 分 13 秒视频</div>
+                <div class="desc">结合「困意的 AI 呆猫」发布 B 站实机整活视频，联动小红书与小黑盒宣发</div>
+              </div>
             </div>
           </div>
         </div>
@@ -1824,12 +1989,13 @@
         <div class="project-pane" id="pane-kunyi">
           <div class="proj-info">
             <span class="tag tag-blue">内容运营 · AI 协同人设</span>
-            <h3>ACG 内容账号「困意」（小红书 + 小黑盒）</h3>
-            <div class="proj-sub">2026.09 起 ｜ 个人独立运营 ｜ 《怪物猎人》艾露猫 AI 陪伴人设</div>
+            <h3>ACG 内容账号「困意」（小红书 + 小黑盒 + B 站）</h3>
+            <div class="proj-sub">2026.09 起 ｜ 独立运营 ｜ 《怪物猎人》艾露猫 AI 陪伴人设 ｜ 2026.12 新增 B 站实机视频投稿</div>
             <ul class="proj-list">
               <li><strong>把 AI 生产写进人设：</strong>设计了一只以艾露猫为原型的 AI 陪伴伙伴，固定第一人称声口聊游戏日常。AI 负责初稿和配图辅助，我负责定人设、挑选题、控调性和最后一遍修改，因为 AI 写不出玩家游玩时的真实情绪。</li>
               <li><strong>双平台差异化适配：</strong>同一篇内容分别改入口。小黑盒吃「物视角 + 具体数字」，零粉冷启动单条做到 1963 阅读、23 赞、16 评论；小红书吃「求助式提问」，一条崩铁新角色求助帖收到 3 条玩家攻略向长评，周期曝光环比 +94%、封面点击率 20%。</li>
               <li><strong>Excel 48 小时回填复盘：</strong>记录曝光、点击率、互动、涨粉四项数据，通过单一变量对照验证出「封面管点击，内容管留存，评论管增长」。</li>
+              <li><strong>2026 年 12 月多平台扩展：</strong>内容结构扩展为「日常轻吐槽 + 黑白故事条漫 + AI 独立游戏实机展播」，完成《轮回刷宝录》B 站 3 分 13 秒实机片与小红书、小黑盒联动宣发。</li>
             </ul>
           </div>
           <div class="proj-visuals">
@@ -1839,7 +2005,7 @@
                 <span class="mono" style="color:var(--accent-cobalt);">1963 阅读 · 23 赞 · 16 评</span>
               </div>
               <div class="strip-img-wrap" onclick="openLightbox('xhh', '小黑盒单条实拍数据记录', '零粉冷启动下，按小黑盒偏好调整「物视角 + 具体数字」入口后的单篇实测数据：1963 阅读、23 赞、16 评论。', false)">
-                <img data-asset="xhh" src="images/xiaoheihe-strip.png" alt="小黑盒数据条实拍" />
+                <img data-asset="xhh" src="images/xiaoheihe-strip.png" loading="lazy" alt="小黑盒数据条实拍" />
               </div>
             </div>
 
@@ -1849,21 +2015,64 @@
                 <span class="mono" style="color:var(--accent-cobalt);">曝光环比 +94% · 封面点击率 20%</span>
               </div>
               <div class="strip-img-wrap" onclick="openLightbox('xhs', '小红书周期曝光与封面点击率实拍', '针对小红书生态采用「求助式提问」与痛点封面后的周期实测表现：曝光环比 +94%，封面点击率 20%。', false)">
-                <img data-asset="xhs" src="images/xiaohongshu-strip.png" alt="小红书数据卡实拍" />
+                <img data-asset="xhs" src="images/xiaohongshu-strip.png" loading="lazy" alt="小红书数据卡实拍" />
               </div>
             </div>
           </div>
         </div>
 
-        <!-- Pane 4: Community + Arena + Campus Video -->
+        <!-- Pane 4: Game Jam & Local Prototypes -->
+        <div class="project-pane" id="pane-jam-demos">
+          <div class="proj-info">
+            <span class="tag tag-blue">研发协作 · 本地原型</span>
+            <h3>《粘液怪》Game Jam & 本地玩法原型</h3>
+            <div class="proj-sub">2026 ｜ 21 天 7 人团队 Game Jam 完赛作品 + 《寻基缘》/ 像素割草本地原型</div>
+            <ul class="proj-list">
+              <li><strong>TapTap 聚光灯 Game Jam《粘液怪》（2026.10，7 人跨职能团队，副策划）：</strong>立项期提出「以怪物为视角反击人类」玩法方向，被团队采纳为「实验体七号逃出实验室」的世界观基底；玩法框架最终采用主策方案，本人负责在已有 4 关漫画过场基础上设计「每关结束后以文档承接」的碎片化叙事结构并补全剧情文案；完整经历内部试玩方向偏差后整组推倒重来，体验 4 关原型并反馈触手崩断和落点控制手感问题。</li>
+              <li><strong>《寻基缘》（Godot，原型开发中）：</strong>融合「修仙题材 + 搜打撤 + 卡牌 + 合成爬塔肉鸽」，本人主导玩法循环设计、需求拆解与验收调试（脚本代码由 AI 辅助实现），目前已跑通「搜刮 → 合成 → 战斗 → 撤离」最小可玩循环。</li>
+              <li><strong>俯视角像素生存割草 Demo（Python + Pygame）：</strong>独立完成武器、宝箱、附魔与 4 个关卡的需求拆解和验收调试（代码由 AI 辅助产出），打包为可双击运行的 EXE 文件，能完整通关。</li>
+            </ul>
+            <a class="btn-primary" href="https://www.taptap.cn/app/987134" target="_blank" rel="noopener noreferrer">
+              前往 TapTap《粘液怪》作品页在线试玩
+            </a>
+          </div>
+          <div class="proj-visuals">
+            <div class="proj-visual-row">
+              <div class="proof-frame proof-ratio-wide" onclick="openLightbox('slime', '《粘液怪》游戏内实机画面', 'TapTap 聚光灯 2026 Game Jam（主题：涌现）7 人团队完赛作品实机画面。', false)">
+                <img data-asset="slime" src="images/slime-gameplay.jpg" loading="lazy" alt="粘液怪游戏实机画面" />
+                <span class="proof-badge">放大</span>
+              </div>
+              <div class="proof-frame proof-ratio-wide dark-mat" onclick="openLightbox('jamPage', 'TapTap 聚光灯《粘液怪》官方作品页', '已上架 TapTap 试玩评审页面（taptap.cn/app/987134）。', false)">
+                <img data-asset="jamPage" src="images/gamejam-page.jpg" loading="lazy" alt="TapTap Game Jam 作品页截图" />
+                <span class="proof-badge">放大</span>
+              </div>
+            </div>
+            <div class="proj-visual-row">
+              <div class="proof-frame proof-ratio-wide" onclick="openLightbox('xjy1', '《寻基缘》Godot 实机画面（1）', '修仙题材搜打撤 + 卡牌 + 合成爬塔肉鸽原型，已跑通搜刮→合成→战斗→撤离核心循环。', false)">
+                <img data-asset="xjy1" src="images/xunjiyuan-1.jpg" loading="lazy" alt="寻基缘实机图1" />
+                <span class="proof-badge">放大</span>
+              </div>
+              <div class="proof-frame proof-ratio-wide" onclick="openLightbox('xjy2', '《寻基缘》Godot 实机画面（2）', '局内卡牌与合成战斗界面的原型验证画面。', false)">
+                <img data-asset="xjy2" src="images/xunjiyuan-2.jpg" loading="lazy" alt="寻基缘实机图2" />
+                <span class="proof-badge">放大</span>
+              </div>
+            </div>
+            <div class="proof-frame proof-ratio-wide light-mat" onclick="openLightbox('grass', 'Python + Pygame 俯视角像素生存割草 Demo', '包含武器、宝箱、附魔与 4 个完整关卡，本地可双击 EXE 通关运行。', false)">
+              <img data-asset="grass" src="images/grass-demo.jpg" loading="lazy" alt="像素生存割草 Demo 实拍" />
+              <span class="proof-badge">放大</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pane 5: Community + Arena + Campus Video -->
         <div class="project-pane" id="pane-community">
           <div class="proj-info">
             <span class="tag">长线社群 · 玩法教学 · 视频制作</span>
             <h3>7 年玩家群 · 斗魂 130H 教学 · 校园展播短片</h3>
             <div class="proj-sub">2019 – 2026 ｜ 覆盖社群治理、玩法知识产品化与 3 分钟短片全流程交付</div>
             <ul class="proj-list">
-              <li><strong>玩家群「绝了」（2019 – 至今）：</strong>自主拉起的 45 人跨年龄段群（初中到大学），负责群规、准入和矛盾调解，7 年零恶性冲突。组织开黑 1000+ 次、群内小型赛事数十场（独立定赛制和排期），通过发起新游戏联机局召回流失成员（单次带回 5 到 6 人）；群内长期保有 1 位云顶宗师和 4 位 FPS 高玩。</li>
-              <li><strong>斗魂竞技场实战指导（十点零电竞，2025.06 – 09）：</strong>通过 B 站主播直播间实战考核进店接单（客户来自店铺主播流量，本人负责接单教学与店内英雄梯度/海克斯构筑拆解共建），3 个月完成 1v1 实战指导约 130 小时（60 元/时）、营收约 8000 元，客户以回头客为主。</li>
+              <li><strong>玩家群「绝了」（2019.01 – 至今）：</strong>2019 年 1 月与小学同学共建的 45 人跨年龄段玩家群（初中到大学），建群初期即担任核心管理员与日常组局/赛事发起人，负责群规、准入和矛盾调解，7 年零恶性冲突。组织开黑 1000+ 次、群内小型赛事数十场（独立定赛制和排期），包含 2024 年暑期自建 20 人 MC 整合包服务器及多次新游联机召回流失成员（单次带回 5 到 6 人）；群内长期保有 1 位云顶宗师和 4 位 FPS 高玩。</li>
+              <li><strong>斗魂竞技场实战指导（十点零电竞，2025.06 – 09）：</strong>通过 B 站主播直播间实战考核入选指导团队（客户来自店铺主播流量，本人负责接单教学与店内英雄梯度/海克斯强化构筑拆解共建），3 个月完成 1v1 实战指导约 130 小时（60 元/时）、营收约 8000 元，客户以回头客为主。</li>
               <li><strong>高校短视频《竹未出土先有节》（2026.03 – 06）：</strong>10 人团队里一人跑完 3 分钟短片的脚本、分镜、剪辑和字幕音效，对接指导老师改稿 3 轮按期交付，已在第三届高校「青春学习堂」大赛官网展播（本人署名），团队拟获一等奖。</li>
             </ul>
           </div>
@@ -1871,11 +2080,11 @@
             <div class="stat-board-4">
               <div class="stat-card-clean">
                 <div class="big">7 年 / 45 人</div>
-                <div class="desc">跨初高中至大学，零恶性冲突，峰值日消息 99+，日常稳定活跃 7–8 人</div>
+                <div class="desc">2019.01 共建并担任核心管理员，跨初高中至大学，零恶性冲突，峰值日消息 99+</div>
               </div>
               <div class="stat-card-clean">
                 <div class="big">1000+ 次</div>
-                <div class="desc">日常组局开黑与数十场小型赛事，独立定赛制和排期，新游局单次召回 5–6 人</div>
+                <div class="desc">日常组局与数十场小型赛事、2024 暑期 20 人 MC 服，新游局单次召回 5–6 人</div>
               </div>
               <div class="stat-card-clean">
                 <div class="big">130H / 8000元</div>
@@ -1919,26 +2128,26 @@
     </div>
   </section>
 
-  <!-- SECTION 4: 74 GAMES ARCHIVE -->
+  <!-- SECTION 4: 101 GAMES ARCHIVE -->
   <section id="archive" class="section">
     <div class="container">
       <div class="section-head">
         <div>
           <h2 class="section-title">全量游戏经历档案</h2>
-          <p class="section-desc">45 款正式版 + 29 款童年页游（共 74 款）</p>
+          <p class="section-desc">57 款正式/测试版 + 44 款童年页游（共 101 款，去重独立 IP 99 款）</p>
         </div>
       </div>
 
       <div class="archive-controls">
         <div id="filter-pills" class="filter-pills"></div>
-        <input id="game-search" class="search-input" type="search" placeholder="搜游戏名或关键词，如 英雄联盟 / 肉鸽" aria-label="搜索游戏经历" />
+        <input id="game-search" class="search-input" type="search" placeholder="搜游戏名或关键词，如 英雄联盟 / 搜打撤 / 肉鸽" aria-label="搜索游戏经历" />
       </div>
 
       <div id="archive-grid" class="archive-grid"></div>
 
       <details class="webgame-box">
-        <summary>展开童年页游记忆库（4399 等 29 款）</summary>
-        <div class="webgame-tags" id="webgame-tags"></div>
+        <summary>展开童年页游记忆库（4399 / 7k7k，44 款）</summary>
+        <div id="webgame-tags"></div>
       </details>
     </div>
   </section>
@@ -2009,9 +2218,9 @@
         tier: 'gold',
         tierLabel: '黄金阶 · 02',
         title: '限时模式一关就淡游，常驻上线又会吸干老模式',
-        summary: '从共鸣之战、今年守望万圣节模式停玩，以及 CF 多人生化的演变，看高爽感副玩法的两难。',
+        summary: '从共鸣之战、2026 年守望万圣节模式停玩，以及 CF 多人生化的演变，看高爽感副玩法的两难。',
         paragraphs: [
-          '高爽感模式很容易拉高玩家的体验阈值。王者荣耀的共鸣之战和今年守望先锋的万圣节「疯狂谜影」上线时，我都玩得很上头；但模式一下架，回到常规模式觉得节奏慢、限制多（守望加上路霸重做），我之后就没再打开过王者，守望也慢慢淡游了，社区里催返场的声音也特别大。',
+          '高爽感模式很容易拉高玩家的体验阈值。王者荣耀的共鸣之战和 2026 年守望先锋的万圣节「疯狂谜影」上线时，我都玩得很上头；但模式一下架，回到常规模式觉得节奏慢、限制多（守望加上路霸重做），我之后就没再打开过王者，守望也慢慢淡游了，社区里催返场的声音也特别大。',
           '反过来，如果直接常驻，又会出现另一种生态迁移。以前玩穿越火线，多人生化模式出来之后，原本的老生化模式玩的人一下子少了很多，大家都往爽感密度更高的多人生化那边跑了。',
           '所以运营这类玩法，上架前就得想清楚退路：打算做限时活动的，适合做成固定周期返场并每次换新词条；如果数据证明大家真的离不开，就干脆拆出来做成常驻副玩法，配上轻量的赛季目标，像差分宇宙和斗魂竞技场那样接住这批人。'
         ]
@@ -2021,9 +2230,9 @@
         tier: 'gold',
         tierLabel: '黄金阶 · 03',
         title: '三国杀「奇技斗地主」：老规则叠加技能自由搭配',
-        summary: '最近刚上线的全新斗地主模式，把不同技能自由组合放进三分钟短局，社区反响很热。',
+        summary: '2026 年 11 月上线的全新斗地主模式，把不同技能自由组合放进三分钟短局，社区反响很热。',
         paragraphs: [
-          '《三国杀》最近刚上线的限时玩法「奇技斗地主」，在经典斗地主规则基础上直接加入了不同技能的自由搭配，三分钟一局，换个技能组合就是完全不一样的体验。',
+          '《三国杀》2026 年 11 月上线的限时玩法「奇技斗地主」，在经典斗地主规则基础上直接加入了不同技能的自由搭配，三分钟一局，换个技能组合就是完全不一样的体验。',
           '这个模式能很快火起来，一方面是斗地主规则人人都会，零教学成本；另一方面是把不同武将的技能拿出来自由对碰，玩家不用等出新卡就能自己研究各种离谱流派。上线后玩的人很多，社区反响也很好，被不少玩家称为最有趣的斗地主模式。',
           '其实它和云顶海克斯、王者共鸣之战底层很像：都是在玩家最熟悉的既有规则上，叠一层低门槛的技能组合维度，既不劝退，又能靠高频的新鲜感和爽局带动讨论。'
         ]
@@ -2032,10 +2241,10 @@
         id: 'cosmetic-pay',
         tier: 'gold',
         tierLabel: '黄金阶 · 04',
-        title: '今年深玩的三款游戏，付费全落在外观层，不碰强度',
+        title: '2026 年深玩的三款游戏，付费全落在外观层，不碰强度',
         summary: '对比明日方舟、洛克王国：世界与逆战：未来，看低焦虑环境下玩家为什么愿意留下来收集。',
         paragraphs: [
-          '盘了一下我今年深度投入的三款产品：明日方舟（累计签到 2099 天，外观微氪约 600 元）、洛克王国：世界（511.8 小时四赛季大师，外观与通行证约 250 元）、逆战：未来（469.1 小时 S0/S1 全收集）。它们有一个很明显的共同点：付费点都集中在皮肤、UI、服装和入场特效上，不卖核心对抗强度。',
+          '盘了一下 2026 年深度投入的三款产品：明日方舟（累计签到 2099 天，外观微氪约 600 元）、洛克王国：世界（511.8 小时四赛季大师，外观与通行证约 250 元）、逆战：未来（469.1 小时 S0/S1 全收集）。它们有一个很明显的共同点：付费点都集中在皮肤、UI、服装和入场特效上，不卖核心对抗强度。',
           '洛克王国：世界甚至允许玩家通过好友社交进别人世界抓通行证对应的精灵。正因为零氪和低氪玩家在核心玩法上不吃亏、没有被数值追着打的焦虑，大家才有心情留下来做全图鉴收集、做二创、在群里互相带。',
           '当然，不卖数值意味着产品必须靠持续的内容或收集目标留人。逆战：未来在 S0/S1 集满后 S2 我就退坑了，正好从反面说明了收集驱动型玩法很怕内容空窗。'
         ]
@@ -2105,89 +2314,122 @@
       renderHex();
     }
 
-    // ==================== 74 GAMES ARCHIVE ====================
+    // ==================== 101 GAMES ARCHIVE ====================
     const IMG_MAP = {
       pbz: { src: 'pbzFull', long: true, title: '《影之刃零》一周目全清实拍长图', cap: '33.43H 一周目通关，BOSS 75/75，全收集 511/511，地图探索 509/509，Steam 42.2H 全成就。' },
       bmw: { src: 'bmwFull', long: true, title: '《黑神话：悟空》实拍进度长图', cap: '29.2H 推进至第五回，全收集 175/245，影神图 156/203，中断后看视频云完结局。' },
       nz: { src: 'nzFull', long: true, title: '《逆战：未来》469.1H 仓库全收集长图', cap: 'S0/S1 全金武紫武、插件、饰品全收集，付费点全在皮肤不碰数值强度。' },
       ark: { src: 'ark', long: false, title: '《明日方舟》累计签到 2099 天实拍', cap: '注册 2642 天、签到 2099 天、120 级、集成战略 5 期累计解锁 1045 件藏品。' },
-      hsr: { src: 'hsr', long: false, title: '《崩坏：星穹铁道》约 997 天记录实拍', cap: '长期体验模拟宇宙、差分宇宙与货币战争，微氪约 500 元。' },
+      hsr: { src: 'hsr', long: false, title: '《崩坏：星穹铁道》开服入坑 · 注册约 997 天实拍', cap: '2023.04 开服入坑，3.7 阶段性退坑约一年后于 2026.12 回流，深玩模拟/差分宇宙与货币战争，微氪约 500 元。' },
       roco: { src: 'roco', long: false, title: '《洛克王国：世界》511.8H 四赛季大师实拍', cap: '四赛季竞技场大师、异色全收集，付费仅服装与入场特效。' },
       endfield: { src: 'endfield', long: false, title: '《明日方舟：终末地》权限 60 级实拍', cap: '2026-02-13 开服苏醒，权限 60 级、探索 7 级、干员 28、武器 53、光荣之路 67。' }
     };
 
     const CAT_MOBA = 'MOBA 与自走棋';
     const CAT_FPS = '射击与竞技';
-    const CAT_TD = '策略塔防与卡牌';
+    const CAT_TD = '策略与卡牌';
     const CAT_RPG = '回合制与养成';
     const CAT_ARPG = '动作与开放世界';
     const CAT_SANDBOX = '沙盒与生存';
-    const CAT_CASUAL = '聚会休闲与叙事';
+    const CAT_CASUAL = '休闲与叙事';
 
     const ARCHIVE_GAMES = [
-      { name: '英雄联盟', cat: CAT_MOBA, stat: '10 年+ · 大师', note: '斗魂 1v1 指导 130H；专精斗魂与海克斯大乱斗；微氪约 250 元' },
-      { name: '王者荣耀', cat: CAT_MOBA, stat: '100+H · 荣耀百星', note: '赛季初 7 天王者、巅峰 1600+、贵族 4；深玩共鸣之战' },
-      { name: '云顶之弈', cat: CAT_MOBA, stat: '阶段性 · 最高大师', note: '战斗学院永恩版本最高大师，当前钻石；熟悉海克斯策略' },
-      { name: '金铲铲之战', cat: CAT_MOBA, stat: '阶段性 · 钻石', note: '端转手赛季节奏与独立外观商业化体验' },
+      // 1. MOBA 与自走棋（4 款）
+      { name: '英雄联盟', cat: CAT_MOBA, type: '端游 MOBA', stat: '10 年+ · 大师', note: '斗魂 1v1 指导 130H；专精斗魂与海克斯大乱斗；外观微氪约 250 元' },
+      { name: '王者荣耀', cat: CAT_MOBA, type: '移动 MOBA', stat: '100+H · 荣耀百星', note: '7 天王者，荣耀百星 / 巅峰 1600+，贵族 4 约 200 元；2026 限时共鸣之战' },
+      { name: '云顶之弈', cat: CAT_MOBA, type: '自走棋', stat: '阶段性 · 最高大师', note: '阶段性游玩，最高大师，当前钻石；熟悉海克斯强化策略' },
+      { name: '金铲铲之战', cat: CAT_MOBA, type: '移动自走棋', stat: '阶段性 · 钻石', note: '阶段性游玩，钻石；端转手赛季节奏与独立外观商业化体验' },
 
-      { name: '穿越火线（CF）', cat: CAT_FPS, stat: '1000+H', note: '三亿鼠标时期入坑，亲历老生化向多人生化演进' },
-      { name: '逆战：未来', cat: CAT_FPS, stat: '469.1H · 全收集', note: 'S0/S1 全金紫武插件饰品收集，目标达成后 S2 退坑', imgKey: 'nz' },
-      { name: '永劫无间', cat: CAT_FPS, stat: '171.4H · 双排陨星', note: '近战博弈学习曲线与高操作门槛下的组排粘性' },
-      { name: '守望先锋', cat: CAT_FPS, stat: '124H · 白金三', note: '十周年圆梦入坑；今年万圣节深玩疯狂谜影，模式下架与路霸重做后淡游' },
-      { name: '无畏契约', cat: CAT_FPS, stat: '94.7H', note: '战术射击枪械经济、技能博弈与观赛生态体验' },
-      { name: '荒野行动', cat: CAT_FPS, stat: '约半年', note: 'PUBG 配置门槛期平替，亲历外挂泛滥导致退游' },
-      { name: '绝地求生（PUBG）', cat: CAT_FPS, stat: '50H', note: '战术竞技大逃杀标杆体验' },
-      { name: 'Apex 英雄', cat: CAT_FPS, stat: '50H', note: '高机动 TTK 设计与三排信息交互' },
-      { name: '和平精英', cat: CAT_FPS, stat: '不足 10H', note: '移动端吃鸡基础交互体验' },
+      // 2. 射击与竞技（12 款）
+      { name: '命运扳机', cat: CAT_FPS, type: '二次元搜打撤 TPS', stat: '37.2H+ · 第 183 名', note: '2026.12 付费内测 161 场+，大师 I，全服矩阵第 183 名，撤离率 54.6%，总资产 80.5M+，出红 58 次，制造枢纽全满级' },
+      { name: '穿越火线', cat: CAT_FPS, type: '经典 FPS', stat: '1000+H', note: '三亿鼠标时期入坑，亲历老生化向多人生化演进' },
+      { name: '逆战：未来', cat: CAT_FPS, type: 'PVE 刷宝射击 FPS', stat: '469.1H · 全收集', note: 'S0/S1 全金紫武 / 插件 / 饰品全收集，外观付费，S2 退坑', imgKey: 'nz' },
+      { name: '逆战（端游老版）', cat: CAT_FPS, type: 'PVE 猎场 FPS', stat: '2014 – 2017', note: '深度游玩大都会 / 樱之城等猎场，亲历至 2017.01 天神套数值商业化演进' },
+      { name: '永劫无间', cat: CAT_FPS, type: '冷兵器动作吃鸡', stat: '171.4H · 双排陨星', note: '近战博弈学习曲线与高操作门槛下的组排粘性' },
+      { name: '守望先锋', cat: CAT_FPS, type: '英雄射击 FPS', stat: '124H · 白金三', note: '2026 十周年入坑，2026 万圣节深玩疯狂谜影，下架且路霸重做后淡游' },
+      { name: '无畏契约', cat: CAT_FPS, type: '战术射击 FPS', stat: '94.7H', note: '战术射击枪械经济、技能博弈与观赛生态体验' },
+      { name: '枪神纪', cat: CAT_FPS, type: '第三人称动作射击 TPS', stat: '2014 年', note: '2014 年网吧不限号期游玩，多职业动作射击早期记忆' },
+      { name: '荒野行动', cat: CAT_FPS, type: '战术竞技 TPS', stat: '约半年', note: '游玩约半年，因外挂泛滥退游' },
+      { name: '绝地求生', cat: CAT_FPS, type: '战术竞技 BR / FPS', stat: '50H', note: '2017 年亲历下沉小网吧端转手变迁' },
+      { name: 'Apex 英雄', cat: CAT_FPS, type: '英雄战术竞技 FPS', stat: '50H', note: '高机动 TTK 设计与三排信息交互' },
+      { name: '和平精英', cat: CAT_FPS, type: '移动战术竞技 TPS', stat: '不足 10H', note: '轻度体验移动端吃鸡基础交互' },
 
-      { name: '明日方舟', cat: CAT_TD, stat: '签到 2099 天', note: '注册 2642 天、120 级、集成战略 5 期累计 1045 藏品', imgKey: 'ark' },
-      { name: '杀戮尖塔 2', cat: CAT_TD, stat: '30H', note: '卡牌构筑循环、遗物联动与随机性控制' },
-      { name: '三国杀', cat: CAT_TD, stat: '20H', note: '重点体验近期上线的「奇技斗地主」技能搭配与双将/国战玩法' },
-      { name: '植物大战僵尸', cat: CAT_TD, stat: '全通关', note: '经典关卡曲线与机制教学样板' },
-      { name: '王国保卫战系列', cat: CAT_TD, stat: '一代全通关', note: '防御塔分支策略与高难关卡节奏' },
-      { name: '保卫萝卜', cat: CAT_TD, stat: '轻度游玩', note: '泛用户轻度塔防上手设计' },
+      // 3. 策略与卡牌（7 款）
+      { name: '明日方舟', cat: CAT_TD, type: '策略塔防 TD', stat: '签到 2099 天', note: '注册 2642 天，120 级，集成战略 5 期累计解锁 1045 件藏品，微氪约 600 元', imgKey: 'ark' },
+      { name: '公主连结 Re:Dive', cat: CAT_TD, type: '卡牌养成', stat: '2020.04 – 2021.01', note: 'B 服竞技场登顶第一，公会战九千名段位，强社交高压对照样本' },
+      { name: '杀戮尖塔 2', cat: CAT_TD, type: 'DBG 卡牌肉鸽', stat: '30H', note: '卡牌构筑循环、遗物联动与随机性控制' },
+      { name: '三国杀', cat: CAT_TD, type: '身份策略卡牌', stat: '20H', note: '重点体验 2026.11 限时玩法「奇技斗地主」' },
+      { name: '植物大战僵尸', cat: CAT_TD, type: '经典塔防 TD', stat: '全通关', note: '经典关卡曲线与机制教学样板' },
+      { name: '王国保卫战系列', cat: CAT_TD, type: '策略塔防 TD', stat: '一代全通关', note: '防御塔分支策略与高难关卡节奏' },
+      { name: '保卫萝卜', cat: CAT_TD, type: '轻量塔防 TD', stat: '轻度游玩', note: '泛用户轻度塔防上手设计' },
 
-      { name: '崩坏：星穹铁道', cat: CAT_RPG, stat: '约 997 天', note: '深玩模拟宇宙、差分宇宙、货币战争；微氪约 500 元', imgKey: 'hsr' },
-      { name: '洛克王国：世界', cat: CAT_RPG, stat: '511.8H · 四赛季大师', note: '异色全收集，体验草系徽章限时玩法；外观/通行证约 250 元', imgKey: 'roco' },
+      // 4. 回合制与养成（2 款）
+      { name: '崩坏：星穹铁道', cat: CAT_RPG, type: '回合制 RPG', stat: '开服 · 约 997 天', note: '2023.04 开服入坑，2025.11–12 于 3.7 退坑约 1 年（未推 4.0 主线），2026.12 回流；微氪约 500 元，深玩模拟/差分宇宙与货币战争', imgKey: 'hsr' },
+      { name: '洛克王国：世界', cat: CAT_RPG, type: '大世界捉宠养成', stat: '511.8H · 四赛季大师', note: '四赛季竞技场大师、异色全收集，外观/通行证约 250 元', imgKey: 'roco' },
 
-      { name: '原神', cat: CAT_ARPG, stat: '578 天 · 58 级', note: '开放世界大版本驱动与长线角色运营，微氪约 250 元' },
-      { name: '明日方舟：终末地', cat: CAT_ARPG, stat: '权限 60 级', note: '2026-02-13 开服入坑，探索 7 级、干员 28、武器 53', imgKey: 'endfield' },
-      { name: '影之刃零', cat: CAT_ARPG, stat: '42.2H · 全成就', note: '33.43H 一周目全清，BOSS 75/75、全收集 511/511', imgKey: 'pbz' },
-      { name: '黑神话：悟空', cat: CAT_ARPG, stat: '29.2H · 第五回', note: '全收集 175/245、影神图 156/203，中断后看视频云完', imgKey: 'bmw' },
-      { name: 'GTA5', cat: CAT_ARPG, stat: '74.8H · 全成就', note: '开放世界系统循环与多线叙事标杆' },
-      { name: '怪物猎人：世界', cat: CAT_ARPG, stat: '44.4H · 本体通关', note: '动作判定与生态塑造，也是艾露猫账号人设灵感来源' },
-      { name: '暖雪', cat: CAT_ARPG, stat: '3.4H', note: '国风暗黑动作肉鸽爽感体验' },
-      { name: '地下城与勇士（DNF）', cat: CAT_ARPG, stat: '轻度游玩', note: '横版端游基础框架认知' },
-      { name: '燕云十六声', cat: CAT_ARPG, stat: '轻度游玩', note: '国风开放世界探索观察' },
-      { name: '逆水寒', cat: CAT_ARPG, stat: '轻度游玩', note: '现代 MMO 轻社交与外观商业化观察' },
+      // 5. 动作与开放世界（14 款）
+      { name: '原神', cat: CAT_ARPG, type: '开放世界 ARPG', stat: '578 天 · 58 级', note: '578 天，58 级，微氪约 250 元' },
+      { name: '明日方舟：终末地', cat: CAT_ARPG, type: '二次元动作 ARPG', stat: '权限 60 级', note: '2026.02.13 开服，权限 60 级，探索 7 级', imgKey: 'endfield' },
+      { name: '影之刃零', cat: CAT_ARPG, type: '单机 ARPG', stat: '42.2H · 全成就', note: '33.43H 一周目全清 511/511，Steam 42.2H 66/66 全成就', imgKey: 'pbz' },
+      { name: '黑神话：悟空', cat: CAT_ARPG, type: '单机 ARPG', stat: '29.2H · 第五回', note: '29.2H 至第五回，中断后看视频云完', imgKey: 'bmw' },
+      { name: 'GTA5', cat: CAT_ARPG, type: '开放世界动作', stat: '74.8H · 全成就', note: '74.8H 全成就，开放世界系统循环与多线叙事标杆' },
+      { name: '怪物猎人：世界', cat: CAT_ARPG, type: '共斗动作 ARPG', stat: '44.4H · 本体通关', note: '44.4H 本体通关，动作判定与生态塑造参考' },
+      { name: '鬼谷八荒', cat: CAT_ARPG, type: '修仙沙盒 ARPG', stat: '数十小时', note: '2021.01 发售期游玩数十小时' },
+      { name: '坎公骑冠剑', cat: CAT_ARPG, type: '像素动作 RPG', stat: '至第五章', note: 'B 服 2021.04 开服玩至第五章，体验 0 点刷新痛点与剧情情绪止损阈值' },
+      { name: '崩坏学园 2', cat: CAT_ARPG, type: '横版动作射击', stat: '2014 年', note: '2014 年渠道服早期体验' },
+      { name: '元气骑士', cat: CAT_ARPG, type: '地牢肉鸽动作', stat: '2019 – 2020', note: '多次通关并解锁困难模式' },
+      { name: '暖雪', cat: CAT_ARPG, type: '动作肉鸽', stat: '3.4H', note: '轻度游玩，国风暗黑动作肉鸽爽感体验' },
+      { name: 'DNF', cat: CAT_ARPG, type: '横版格斗网游', stat: '轻度游玩', note: '轻度游玩，横版端游基础框架认知' },
+      { name: '燕云十六声', cat: CAT_ARPG, type: '开放世界武侠', stat: '轻度游玩', note: '轻度游玩，国风开放世界探索观察' },
+      { name: '逆水寒', cat: CAT_ARPG, type: '武侠 MMO', stat: '轻度游玩', note: '轻度游玩，现代 MMO 轻社交与外观商业化观察' },
 
-      { name: '我的世界（Minecraft）', cat: CAT_SANDBOX, stat: '3000+H', note: '游玩 4–5 年，从盒子版到自建 20 人整合包联机服主' },
-      { name: '泰拉瑞亚', cat: CAT_SANDBOX, stat: '30.6H', note: '2D 沙盒装备驱动探索循环' },
-      { name: '饥荒', cat: CAT_SANDBOX, stat: '7.6H', note: '生存资源压力与联机合作' },
-      { name: '森林', cat: CAT_SANDBOX, stat: '7.2H', note: '环境压迫感与建造探索' },
+      // 6. 沙盒与生存（5 款）
+      { name: '我的世界', cat: CAT_SANDBOX, type: '沙盒建造', stat: '3000+H', note: '3000+H，从 PE 地狱反应核、2016 年 YourCraft 四队 64 人起床战争全服前 2000 与 Hypixel，到 2024 暑期自建 20 人整合包联机服' },
+      { name: '泰拉瑞亚', cat: CAT_SANDBOX, type: '2D 沙盒冒险', stat: '30.6H', note: '30.6H，PC 通关月亮领主 + 早期 1.2 手机版联机' },
+      { name: '未转变者', cat: CAT_SANDBOX, type: '僵尸生存沙盒', stat: '2016 年', note: '2016 年 Steam 启蒙联机作' },
+      { name: '饥荒', cat: CAT_SANDBOX, type: '生存建造', stat: '7.6H', note: '轻度游玩，生存资源压力与联机合作' },
+      { name: '森林', cat: CAT_SANDBOX, type: '恐怖生存', stat: '7.2H', note: '轻度游玩，环境压迫感与建造探索' },
 
-      { name: 'Among Us', cat: CAT_CASUAL, stat: '12.2H', note: '低门槛社交推理与社群破冰' },
-      { name: '糖豆人：终极淘汰赛', cat: CAT_CASUAL, stat: '轻度游玩', note: '派对闯关轻竞技体验' },
-      { name: '鹅鸭杀', cat: CAT_CASUAL, stat: '轻度游玩', note: '语音社交推理热潮体验' },
-      { name: 'QQ 飞车', cat: CAT_CASUAL, stat: '轻度游玩', note: '国民级竞速操作反馈认知' },
-      { name: '极限竞速：地平线', cat: CAT_CASUAL, stat: '轻度游玩', note: '开放世界赛车体验' },
-      { name: '节奏大师', cat: CAT_CASUAL, stat: '轻度游玩', note: '移动端音乐节奏玩法体验' },
-      { name: '开心消消乐', cat: CAT_CASUAL, stat: '轻度游玩', note: '国民级三消关卡认知' },
-      { name: '俄罗斯方块', cat: CAT_CASUAL, stat: '轻度游玩', note: '经典益智循环原型' },
-      { name: 'QQ 堂', cat: CAT_CASUAL, stat: '轻度游玩', note: '休闲对战记忆' },
-      { name: '心跳文学部', cat: CAT_CASUAL, stat: '轻度游玩', note: 'Meta 叙事与反差演出参考' }
+      // 7. 休闲与叙事（13 款）
+      { name: 'Among Us', cat: CAT_CASUAL, type: '社交推理', stat: '12.2H', note: '低门槛社交推理与社群破冰' },
+      { name: '糖豆人：终极淘汰赛', cat: CAT_CASUAL, type: '派对闯关', stat: '轻度游玩', note: '派对闯关轻竞技体验' },
+      { name: '鹅鸭杀', cat: CAT_CASUAL, type: '社交推理', stat: '轻度游玩', note: '语音社交推理热潮体验' },
+      { name: '超级鸡马', cat: CAT_CASUAL, type: '聚会平台对抗', stat: '轻度游玩', note: '友尽类聚会关卡互坑体验' },
+      { name: '大富翁 8', cat: CAT_CASUAL, type: '休闲桌游', stat: '轻度游玩', note: '经典掷骰买地与聚会策略回忆' },
+      { name: 'QQ 飞车', cat: CAT_CASUAL, type: '竞速赛车', stat: '轻度游玩', note: '国民级竞速操作反馈认知' },
+      { name: '极限竞速：地平线', cat: CAT_CASUAL, type: '开放世界竞速', stat: '轻度游玩', note: '开放世界赛车体验' },
+      { name: '节奏大师', cat: CAT_CASUAL, type: '音乐节奏', stat: '轻度游玩', note: '移动端音乐节奏玩法体验' },
+      { name: '天天酷跑', cat: CAT_CASUAL, type: '横版跑酷', stat: '轻度游玩', note: '国民级轻度跑酷商业化与社交榜单体验' },
+      { name: '开心消消乐', cat: CAT_CASUAL, type: '三消益智', stat: '轻度游玩', note: '国民级三消关卡认知' },
+      { name: '俄罗斯方块', cat: CAT_CASUAL, type: '经典益智', stat: '轻度游玩', note: '经典益智循环原型' },
+      { name: 'QQ 堂', cat: CAT_CASUAL, type: '休闲对战', stat: '轻度游玩', note: '休闲泡泡对战记忆' },
+      { name: '心跳文学部', cat: CAT_CASUAL, type: 'Meta 叙事 AVG', stat: '轻度游玩', note: 'Meta 叙事与反差演出参考' }
     ];
 
-    const WEBGAMES = [
-      '造梦西游系列', '死神 VS 火影', '拳皇 wing', '狂扁小朋友', '闪客快打', '双刃战士',
-      '炎龙传说', '勇者之路', '冒险王', '疯狂小人战斗', '合金弹头', '二战前线', '魂斗罗',
-      '坦克大战', '狂扁僵尸', '摩尔庄园', '奥比岛', '洛克王国', '赛尔号',
-      '植物大战僵尸（Flash 版）', '保卫萝卜（网页版）', '美食大战老鼠',
-      '森林冰火人', '黄金矿工', 'Q 版泡泡堂', '火柴人系列', '愤怒的小鸟（Flash 版）',
-      '割绳子', '小鳄鱼爱洗澡'
+    const WEBGAME_GROUPS = [
+      {
+        label: '动作格斗 / RPG（15 款）',
+        items: ['造梦西游系列', '死神 VS 火影', '拳皇 wing / 拳皇', '狂扁小朋友', '闪客快打', '双刃战士', '炎龙传说', '勇者之路', '冒险王（含 7k7k 法师精灵版）', '疯狂小人战斗', '神将世界', '三国小镇', '幻想纹章', '英雄大作战', '勇士的信仰']
+      },
+      {
+        label: '射击（10 款）',
+        items: ['合金弹头', '二战前线', '魂斗罗', '坦克大战', '狂扁僵尸', '生死狙击（页游）', '火线精英（页游）', '爆枪英雄', '战火英雄', '混乱大枪战']
+      },
+      {
+        label: '模拟 / 养成社交（8 款）',
+        items: ['摩尔庄园', '奥比岛', '洛克王国', '赛尔号', '奥奇传说', '龙斗士', '机甲旋风', '热血精灵派']
+      },
+      {
+        label: '塔防（3 款）',
+        items: ['植物大战僵尸（Flash 版）', '保卫萝卜（网页版）', '美食大战老鼠']
+      },
+      {
+        label: '休闲益智（8 款）',
+        items: ['森林冰火人', '黄金矿工', 'Q 版泡泡堂 / 泡泡堂', '火柴人系列', '愤怒的小鸟（Flash 版）', '割绳子（Flash 版）', '小鳄鱼爱洗澡', '入侵游戏公司']
+      }
     ];
 
-    const CATEGORIES = ['全部（45 款正式版）', CAT_MOBA, CAT_FPS, CAT_TD, CAT_RPG, CAT_ARPG, CAT_SANDBOX, CAT_CASUAL];
+    const CATEGORIES = ['全部（57 款正式/测试版）', CAT_MOBA, CAT_FPS, CAT_TD, CAT_RPG, CAT_ARPG, CAT_SANDBOX, CAT_CASUAL];
     let activeCat = CATEGORIES[0];
 
     function renderFilters() {
@@ -2207,7 +2449,7 @@
       const q = (document.getElementById('game-search').value || '').trim().toLowerCase();
       const filtered = ARCHIVE_GAMES.filter(g => {
         const matchCat = activeCat === CATEGORIES[0] || g.cat === activeCat;
-        const matchQ = !q || g.name.toLowerCase().includes(q) || g.note.toLowerCase().includes(q) || g.cat.toLowerCase().includes(q);
+        const matchQ = !q || g.name.toLowerCase().includes(q) || g.note.toLowerCase().includes(q) || g.cat.toLowerCase().includes(q) || (g.type && g.type.toLowerCase().includes(q));
         return matchCat && matchQ;
       });
 
@@ -2225,6 +2467,7 @@
               <span class="archive-item-name">${g.name}</span>
               <span class="archive-item-stat">${g.stat}</span>
             </div>
+            <div style="font-size:11.5px; color:var(--ink-muted); font-weight:600;">${g.type || g.cat}</div>
             <div class="archive-item-note">${g.note}</div>
             ${g.imgKey ? '<div class="archive-img-hint">查看实拍截图</div>' : ''}
           </div>
@@ -2239,7 +2482,28 @@
     }
 
     document.getElementById('game-search').addEventListener('input', renderArchive);
-    document.getElementById('webgame-tags').innerHTML = WEBGAMES.map(n => `<span class="tag">${n}</span>`).join('');
+    document.getElementById('webgame-tags').innerHTML = WEBGAME_GROUPS.map(grp => `
+      <div class="webgame-group">
+        <div class="webgame-group-title">${grp.label}</div>
+        <div class="webgame-tags">${grp.items.map(n => `<span class="tag">${n}</span>`).join('')}</div>
+      </div>
+    `).join('');
+
+    // ==================== SCROLLSPY FOR TOP NAV ====================
+    const navAnchors = Array.from(document.querySelectorAll('.nav-links a[href^="#"]'));
+    const spyTargets = navAnchors.map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+    function updateScrollSpy() {
+      const pos = window.scrollY + 120;
+      let currentId = '';
+      for (const sec of spyTargets) {
+        if (sec.offsetTop <= pos) currentId = sec.id;
+      }
+      navAnchors.forEach(a => {
+        a.classList.toggle('active', a.getAttribute('href') === '#' + currentId);
+      });
+    }
+    window.addEventListener('scroll', updateScrollSpy, { passive: true });
+    updateScrollSpy();
 
     // ==================== LIGHTBOX ====================
     function openLightbox(keyOrUrl, title, caption, isLong) {
